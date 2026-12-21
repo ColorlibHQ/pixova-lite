@@ -1,3 +1,7 @@
+### 2.1.2
+
+- Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
+
 ### 2.1.1
     - Security: reordering the front page sections from the Customizer now
       requires the edit_theme_options capability and a nonce. Previously any

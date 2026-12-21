@@ -4,7 +4,7 @@ Tags:               one-column, two-columns, three-columns, four-columns, right-
 Requires at least:	5.2
 Tested up to:		7.1
 Requires PHP:		7.4
-Stable tag:			2.1.1
+Stable tag:			2.1.2
 
 Pixova Lite
 == Description ==
@@ -114,3 +114,8 @@ The exceptions to this license are as follows:
 
     License: SIL OFL 1.1
     URL: http://scripts.sil.org/OFL
+
+== Changelog ==
+
+= 2.1.2 =
+* Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.

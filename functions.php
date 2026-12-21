@@ -792,3 +792,5 @@ if ( ! function_exists( 'pixova_lite_register_dynamic_styles' ) ) {
 	}
 	add_action( 'init', 'pixova_lite_register_dynamic_styles', 5 );
 }
+
+require get_parent_theme_file_path( 'inc/showcase.php' );
